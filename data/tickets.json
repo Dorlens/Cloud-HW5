@@ -1,0 +1,9 @@
+[
+  {
+    "ticketId": "TKT-FA20F8AC",
+    "orderId": "ORD-1001",
+    "issue": "My shipment has not moved for three days.",
+    "status": "open",
+    "createdAt": "2026-07-24T21:10:47.572Z"
+  }
+]

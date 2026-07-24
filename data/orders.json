@@ -1,0 +1,18 @@
+[
+  {
+    "orderId": "ORD-1001",
+    "status": "awaiting_carrier_pickup",
+    "eta": "2026-07-29"
+  },
+  {
+    "orderId": "ORD-1002",
+    "status": "in_transit",
+    "eta": "2026-07-27"
+  },
+  {
+    "orderId": "ORD-1003",
+    "status": "delivered_to_mailroom",
+    "eta": "2026-07-23"
+  }
+]
+
